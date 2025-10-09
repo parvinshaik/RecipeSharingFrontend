@@ -13,7 +13,7 @@ const Recipes = () => {
   }, []);
 
   const getRecipes = () => {
-    fetch("https://recipesharingbackend-4pyg.onrender.com/auth/recipe", { //http://localhost:2000/auth/recipe
+    fetch("https://recipesharingbackend-1-clnu.onrender.com/auth/recipe", { //http://localhost:2000/auth/recipe , https://recipesharingbackend-4pyg.onrender.com/auth/recipe"
       
       method: "GET",
       headers: {
@@ -41,7 +41,8 @@ const Recipes = () => {
         // Send a DELETE request to the server
         const response = await fetch(
           //`http://localhost:2000/auth/recipe/${recipeId}`,
-          `https://recipesharingbackend-4pyg.onrender.com/auth/recipe/${recipeId}`,
+          //`https://recipesharingbackend-4pyg.onrender.com/auth/recipe/${recipeId}`,
+          `https://recipesharingbackend-1-clnu.onrender.com/auth/recipe/${recipeId}`,
           {
             method: "DELETE",
           }
@@ -73,7 +74,8 @@ const Recipes = () => {
       const response = await fetch(
         //`http://localhost:2000/auth/likedRecipes/${recipeId}`,
         
-      `https://recipesharingbackend-4pyg.onrender.com/auth/likedRecipes/${recipeId}`,
+      //`https://recipesharingbackend-4pyg.onrender.com/auth/likedRecipes/${recipeId}`,
+      `https://recipesharingbackend-1-clnu.onrender.com/auth/likedRecipes/${recipeId}`,
         {
           method: "POST",
         }
@@ -104,7 +106,8 @@ const Recipes = () => {
         let Searchedrecipes = await fetch(
           //`http://localhost:2000/auth/searchRecipes/${e.target.value}`,
           
-           `https://recipesharingbackend-4pyg.onrender.com/auth/searchRecipes/${e.target.value}`,
+           //`https://recipesharingbackend-4pyg.onrender.com/auth/searchRecipes/${e.target.value}`,
+           `https://recipesharingbackend-1-clnu.onrender.com/auth/searchRecipes/${e.target.value}`,
 
           {
             method: "GET",

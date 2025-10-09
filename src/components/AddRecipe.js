@@ -54,7 +54,8 @@ const AddRecipe = () => {
     try {
       const response = await fetch(
         //"http://localhost:2000/auth/recipe",
-        "https://recipesharingbackend-4pyg.onrender.com/auth/recipe",
+        //"https://recipesharingbackend-4pyg.onrender.com/auth/recipe",
+        "https://recipesharingbackend-1-clnu.onrender.com/auth/recipe",
         {
           method: "POST",
           headers: {

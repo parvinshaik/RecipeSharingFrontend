@@ -15,7 +15,8 @@ const LikedProducts = () => {
       // Make a GET request to the /api/liked-products endpoint
       const response = await fetch(
         //"http://localhost:2000/auth/likedRecipes"
-        "https://recipesharingbackend-4pyg.onrender.com/auth/likedRecipes",
+        //"https://recipesharingbackend-4pyg.onrender.com/auth/likedRecipes",
+        "https://recipesharingbackend-1-clnu.onrender.com/auth/likedRecipes",
       );
 
       if (!response.ok) {
@@ -40,7 +41,8 @@ const LikedProducts = () => {
       ) {
         const response = await fetch(
           //`http://localhost:2000/auth/removeLiked/${recipeId}`,
-          `https://recipesharingbackend-4pyg.onrender.com/auth/removeLiked/${recipeId}`,
+          //`https://recipesharingbackend-4pyg.onrender.com/auth/removeLiked/${recipeId}`,
+          `https://recipesharingbackend-1-clnu.onrender.com/auth/removeLiked/${recipeId}`,
           {
             method: "DELETE",
           }

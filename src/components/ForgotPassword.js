@@ -20,7 +20,8 @@ const UpdatePassword = () => {
     try {
       const response = await fetch(
         //"http://localhost:2000/auth/forgotpassword",
-        "https://recipesharingbackend-4pyg.onrender.com/auth/forgotpassword",
+        //"https://recipesharingbackend-4pyg.onrender.com/auth/forgotpassword",
+        "https://recipesharingbackend-1-clnu.onrender.com/auth/forgotpassword",
         {
           method: "PUT",
           headers: {

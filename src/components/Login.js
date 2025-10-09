@@ -20,7 +20,8 @@ const Login = () => {
     try {
       let response = await fetch(
         //"http://localhost:2000/auth/login",
-        "https://recipesharingbackend-4pyg.onrender.com/auth/login",
+        //"https://recipesharingbackend-4pyg.onrender.com/auth/login",
+        "https://recipesharingbackend-1-clnu.onrender.com/auth/login",
       
         {
           method: "POST",

@@ -22,7 +22,8 @@ const Register = () => {
       const response = await fetch(
        // "https://recipe-app-mern.onrender.com/auth/register",
        //"http://localhost:2000/auth/register",
-       "https://recipesharingbackend-4pyg.onrender.com/auth/register",
+       //"https://recipesharingbackend-4pyg.onrender.com/auth/register",
+       "https://recipesharingbackend-1-clnu.onrender.com/auth/register",
         {
           method: "POST",
           headers: { "Content-Type": "application/json" },
